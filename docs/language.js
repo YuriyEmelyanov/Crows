@@ -1,0 +1,1 @@
+(() => {const a=document.querySelector('[data-switch]');if(!a)return;const base=a.getAttribute('href');const update=()=>{a.setAttribute('href',base+location.hash);}; window.addEventListener('hashchange',update);update();})();
