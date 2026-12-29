@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Памятка за столом и справочник игрока Crows PT3: бой, заклинания, снаряжение и вылазки."><title>Crows · Правила под рукой</title><link rel="stylesheet" href="../style.css?v=7"><script src="catalog-data.js?v=5" defer></script><script src="rules-expanded.js?v=7" defer></script><script src="more-rules.js?v=5" defer></script><script src="guide.js?v=5" defer></script><script src="catalog.js?v=5" defer></script><script src="../language.js?v=6" defer></script><link rel="alternate" hreflang="en" href="../"><link rel="alternate" hreflang="ru" href="./"></head>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Памятка за столом и справочник игрока Crows PT3: бой, заклинания, снаряжение и вылазки."><title>Crows · Правила под рукой</title><link rel="stylesheet" href="../style.css?v=8"><script src="catalog-data.js?v=5" defer></script><script src="rules-expanded.js?v=7" defer></script><script src="more-rules.js?v=5" defer></script><script src="guide.js?v=5" defer></script><script src="catalog.js?v=5" defer></script><script src="../language.js?v=6" defer></script><link rel="alternate" hreflang="en" href="../"><link rel="alternate" hreflang="ru" href="./"></head>
 <body><a class="skip" href="#main">К правилам</a>
 <header class="jump"><div class="wrap site-nav"><a class="home" href="./#main">CROWS</a><nav class="language-switch" aria-label="Язык"><a href="../" lang="en" hreflang="en" aria-label="English" data-switch>EN</a><a href="./" lang="ru" hreflang="ru" aria-label="Русский" aria-current="page">RU</a></nav><nav class="role-switch" aria-label="Режим справочника"><a href="./" aria-current=page>Игрок</a><a href="gm/" >Мастер</a></nav><nav class="section-jumps" aria-label="Основная навигация"><a href="#main">Памятка</a><a href="#checks">Проверки</a><a href="#combat">Бой</a><a href="#conditions">Состояния</a><a href="#equipment">Снаряжение</a><a href="#spells">Магия</a><a href="#journey">Вылазка</a><a href="#overnight">Отдых</a><a href="#advancement">Развитие</a><a href="#start-crow">Герой</a><a href="#player-village">Деревня</a><a href="hirelings.html">Наёмники</a><a href="#lookup">Правила и поиск</a></nav></div></header>
 <main id="main" class="wrap">
@@ -19,14 +19,14 @@
 <div>
 <section class="block" id="checks"><h2><span aria-hidden="true">01</span> Проверки</h2>
 <p class="formula"><b>2d10</b> + характеристика</p>
-<p>Бросок нужен, если можно и преуспеть, и провалиться. Если план снимает риск, не бросай.</p>
+<p>Бросок нужен, когда есть риск. Сложи числа на двух десятигранных кубиках, прибавь характеристику и действующие поправки. Результат определяет <strong>ступень проверки (исход)</strong>: именно её ищи в таблице задачи или способности. Если план снимает риск, бросок не нужен.</p>
 <table class="steps"><caption class="sr">Три ступени проверки</caption><tbody>
-<tr><th scope="row">≤ 11</th><td><strong>Неудача.</strong> Возможны последствия.</td></tr>
-<tr><th scope="row">12–16</th><td><strong>Частичный успех</strong> или успех с ценой.</td></tr>
-<tr><th scope="row">17+</th><td><strong>Полный успех.</strong></td></tr></tbody></table>
+<tr><th scope="row">I · до 11</th><td><strong>Неудача.</strong> Возможны последствия.</td></tr>
+<tr><th scope="row">II · 12–16</th><td><strong>Частичный успех</strong> или успех с ценой.</td></tr>
+<tr><th scope="row">III · 17 и выше</th><td><strong>Полный успех.</strong></td></tr></tbody></table>
 <dl><div><dt>Крит: 19–20 на кубиках</dt><dd>III ступень и дополнительная выгода.</dd></div><div><dt>Рок: 2–3 на кубиках</dt><dd>I ступень и тяжёлое осложнение. Не исправить усилием.</dd></div></dl>
 </section>
-<section class="block"><h2><span aria-hidden="true">02</span> Преимущество и усилие</h2>
+<section class="block" id="check-modifiers"><h2><span aria-hidden="true">02</span> Преимущество и усилие</h2>
 <table class="steps modifiers"><caption class="sr">Влияние преимуществ и помех</caption><tbody>
 <tr><th scope="row">Одно</th><td>Преимущество <strong>+2</strong> / помеха <strong>−2</strong>.</td></tr>
 <tr><th scope="row">Двойное</th><td><strong>±1 ступень</strong> вместо ±2 к броску.</td></tr></tbody></table>
@@ -95,14 +95,14 @@
 </div></section>
 <section class="sheet detail-sheet" id="conditions" aria-labelledby="conditionsTitle"><header class="sheethead"><div><p class="eyebrow">Rules, стр. 12–13 PDF</p><h2 id="conditionsTitle">Состояния</h2></div></header>
 <p>Одно и то же состояние не накладывается дважды, если особый эффект не говорит иначе.</p>
-<table class="look-table"><thead><tr><th>Состояние</th><th>Что меняется</th><th>Когда заканчивается</th></tr></thead><tbody>
+<div class="wide-table"><table class="look-table"><thead><tr><th>Состояние</th><th>Что меняется</th><th>Когда заканчивается</th></tr></thead><tbody>
 <tr><th scope="row">Благословлён</th><td>Преимущество ко всем проверкам; к урону атаки добавь ещё раз её характеристику.</td><td>Обычно в конце хода исследования.</td></tr>
 <tr><th scope="row">Схвачен</th><td>Скорость 0, нельзя фланкировать, атаки по тебе с преимуществом. Двигаешься вместе с захватившим; если не крупнее тебя, его скорость вдвое меньше.</td><td>Он отпустил, вышел из дальности, погиб, упал или потерял сознание. Либо ты <a href="#maneuvers">вырвался манёвром</a>.</td></tr>
 <tr><th scope="row">Лежит</th><td>Половина скорости. Ближние атаки с помехой; не фланкируешь. Ближние атаки по тебе с преимуществом, дальние с помехой. В свой ход можно лечь бесплатно.</td><td>Встань манёвром, если скорость хотя бы 1.</td></tr>
 <tr><th scope="row">Уязвим</th><td>При каждом получении урона дополнительно 1d6.</td><td>Обычно в конце хода исследования.</td></tr>
 <tr><th scope="row">Без сознания</th><td>Лежишь, скорость 0, не действуешь и не реагируешь. Ловкость и Сила автоматически дают рок. Двойная помеха к Разуму, чтобы заметить окружение. Атаки по тебе дают III ступень; на крит всё ещё бросают.</td><td>Урон будит; громкий звук будит спящих в 10 клетках.</td></tr>
 <tr><th scope="row">Ослаблен</th><td>Помеха на все проверки; атаки по тебе с преимуществом.</td><td>В конце хода исследования.</td></tr>
-</tbody></table>
+</tbody></table></div>
 </section>
 <section class="sheet detail-sheet expedition" id="journey" aria-labelledby="secondTitle">
 <header class="sheethead"><div><p class="eyebrow">Памятка игрока · между боями</p><h2 id="secondTitle">Вылазка и возвращение</h2><p class="guide-links"><a href="#pt3-overland">Роли и темп</a><a href="#pt3-miasma">Миазма</a><a href="#player-pets-transport">Питомцы и транспорт</a><a href="#player-village">Деревня</a></p></div><div class="sheetmark"></div></header>
@@ -114,11 +114,11 @@
 <li><strong>Раздайте роли.</strong> Рискованные задачи идут по порядку: поддержка → проводник → разведчик → следопыт.</li>
 <li><strong>Пройдите маршрут.</strong> Ведущий считает поправки и обычно дважды проверяет дорожную встречу за день.</li>
 </ol>
-<table class="steps"><caption class="sr">Базовая дальность и риск встреч</caption><thead><tr><th scope="col">Темп</th><th scope="col">Гексы</th><th scope="col">Риск*</th></tr></thead><tbody>
+<div class="wide-table"><table class="steps"><caption class="sr">Базовая дальность и риск встреч</caption><thead><tr><th scope="col">Темп</th><th scope="col">Гексов в день</th><th scope="col"><a href="#travel-en">EN</a>*</th></tr></thead><tbody>
 <tr><th scope="row">Медленный</th><td>1</td><td>2 · преимущество к ролям</td></tr>
 <tr><th scope="row">Обычный</th><td>2</td><td>4</td></tr>
-<tr><th scope="row">Быстрый</th><td>3</td><td>6 · помеха к ролям</td></tr></tbody></table>
-<p class="compact-source">* Базовое число встречи: встреча при <strong>d10 ≤ числу</strong>. Дальность меняют скорость самого медленного участника, транспорт и маршрут.</p>
+<tr><th scope="row">Быстрый</th><td>3</td><td>6 · помеха к ролям</td></tr></tbody></table></div>
+<p class="compact-source">* Базовое число встречи: встреча при <strong>d10 ≤ числу</strong>. Дальность меняют скорость самого медленного участника, транспорт и маршрут. <a href="#pt3-overland">Разобрать день на примере ↓</a></p>
 </section>
 <section class="block" id="dungeon-turn"><h3><span aria-hidden="true">09</span> В руинах</h3>
 <ol class="procedure"><li><strong>Вошли → начали ход.</strong> Обычно <strong>30 реальных минут</strong>, не полчаса в мире игры.</li><li><strong>Действуйте.</strong> Скажите, кто исследует и кто несёт свет. Ведущий может закончить ход раньше.</li><li><strong>Конец хода:</strong> бросьте кубики использования света и других эффектов, привязанных к концу хода; ведущий проверяет встречу, затем начинается новый ход.</li></ol>
@@ -160,15 +160,36 @@
 <div class="rule-jumps"><a href="traits.html">Деревья черт</a><a href="#pt3-overland">Дорога и роли</a><a href="#pt3-miasma">Миазма</a><a href="#pt3-backlash">Обратный удар</a><a href="#player-pets-transport">Питомцы и транспорт</a><a href="#player-village">Деревня</a><a href="#player-crafting">Ремесло</a><a href="#player-recipes">Рецепты</a><a href="#player-enchantment-effects">Эффекты чар</a><a href="#combat">Манёвры, действия, реакции</a><a href="#conditions">Состояния</a><a href="#levels">Уровни</a><a href="#equipment">Предметы</a><a href="#spells">Заклинания</a></div><label for="q">Поиск по правилам, снаряжению и заклинаниям (RU / EN)</label><div class="search"><input id="q" type="search" placeholder="Например: миазма, рана или Effort" autocomplete="off" disabled><button id="clear" type="button" hidden>Очистить</button></div>
 <div class="filters" id="filters" aria-label="Разделы"></div><p role="status" id="count"></p>
 <div class="results" id="results"></div><noscript>Для поиска включи JavaScript. Памятка и таблица боя доступны без него.</noscript>
-</section><section class="sheet detail-sheet extended" id="pt3-overland" lang="ru" data-source="Rules Booklet PT3, 24–28">
+</section><section class="sheet detail-sheet extended" id="pt3-overland" lang="ru" data-source="Rules Booklet PT3, 14–15, 24–29">
 <h2>Дорога: темп и роли</h2>
-<p><strong>1 гекс = 5 миль.</strong> Сначала выберите темп и маршрут, затем роли. Рискованные проверки идут в порядке: помощники → проводник → разведчик → следопыты. Ведущий определяет пройденное и проверяет встречи дважды. На точке интереса возможны ходы исследования. День заканчивается отдыхом; на привале в миазме люди проверяют сопротивление.</p>
-<div class="wide-table"><table class="look-table"><caption>Темп до поправок · EN — число встречи</caption><thead><tr><th>Темп</th><th>Гексы</th><th>EN пути и отдыха</th><th>Проверки роли</th></tr></thead><tbody>
-<tr><th>Медленный</th><td>1</td><td>2</td><td>Преимущество</td></tr><tr><th>Обычный</th><td>2</td><td>4</td><td>Без поправки</td></tr><tr><th>Быстрый</th><td>3</td><td>6</td><td>Помеха</td></tr>
+<p>Представьте карту, разделённую на шестиугольники (гексы). Один гекс равен 5 милям, примерно 8 км. В Crows дальность путешествия считают <strong>в гексах за игровой день</strong>. За день весь отряд проходит несколько гексов, иногда отвлекается на встречи или исследование мест, а вечером устраивает отдых.</p>
+<nav class="rule-jumps" aria-label="В этом разделе"><a href="#travel-day">Как проходит день</a><a href="#travel-pace">Темп и дальность</a><a href="#travel-en">Число встречи</a><a href="#travel-speed">Скорость отряда</a><a href="#travel-roles">Роли и исходы</a><a href="#travel-example">Пример дня</a></nav>
+<h3 id="travel-day">Как проходит день путешествия</h3>
+<ol class="procedure">
+<li>Игроки решают, куда идти, и выбирают общий темп: осторожный, обычный или быстрый.</li>
+<li>Игроки и наёмники выбирают роли. Безопасные задачи дают небольшой гарантированный результат. Если задача рискованная, бросают кубики: помощники первыми, затем проводник, разведчик и следопыты.</li>
+<li>Мастер определяет, сколько гексов можно пройти за день, с учётом скорости, дороги и результатов ролей. После проверок ролей он проверяет, случатся ли встречи в пути (обычно две проверки за день).</li>
+<li>Отряд идёт по карте. Если обнаружили интересное место, можно пройти мимо или остановиться и исследовать его. Долгое исследование (более трёх <a href="#dungeon-turn">ходов подземелья</a>) может сократить оставшийся путь.</li>
+<li>День заканчивается <a href="#overnight">отдыхом</a>. На отдыхе снаружи мастер отдельно проверяет встречу; люди, отдыхавшие в <a href="#pt3-miasma">миазме</a>, проверяют сопротивление ей.</li>
+</ol>
+<h3 id="travel-pace">Темп: сколько гексов за игровой день</h3>
+<p>Темп выбирает весь отряд. Быстро двигаться выгодно по расстоянию, но опаснее: встречи вероятнее, а рискованные задачи выполнять труднее. Это базовая дальность <strong>до поправок</strong>.</p>
+<div class="wide-table"><table class="look-table travel-compact"><caption>Базовый дневной темп</caption><thead><tr><th>Темп</th><th>Гексов в день</th><th><a href="#travel-en">EN</a> (путь и отдых)<br><a href="#check-modifiers">Проверки роли</a></th></tr></thead><tbody>
+<tr><th>Медленный</th><td>1</td><td><strong>2</strong> · преимущество</td></tr><tr><th>Обычный</th><td>2</td><td><strong>4</strong> · без поправки</td></tr><tr><th>Быстрый</th><td>3</td><td><strong>6</strong> · помеха</td></tr>
 </tbody></table></div>
-<p><strong>Скорость отряда:</strong> берите самую низкую; у всадника или пассажира учитывается скорость животного или транспорта. Скорость ≤3: −1 гекс; 4–6: без поправки; 7–9: +1; ≥10: +2. Весь день по дороге: +1. Переправа без моста или плавсредства либо движение против течения: −1. По течению: +1.</p>
-<p>По одному проводнику и разведчику, если задача разведчика не разрешает второго. Помощников и следопытов может быть несколько. PC и наёмники выбирают безопасную задачу без броска или рискованную; участник без роли может сделать отдельную проверку помощи для рискованной задачи. Л — Ловкость, Р — Разум, С — Сила. Бросок роли: 2к10 + одна указанная характеристика.</p>
-<div class="wide-table"><table class="look-table"><caption>Роли и исходы I / II / III</caption><thead><tr><th>Роль и задача</th><th>Безопасно / бросок</th><th>I</th><th>II</th><th>III</th></tr></thead><tbody>
+<h3 id="travel-en">Что такое число встречи (EN)</h3>
+<p>Это не количество встреч, а порог на одном десятигранном кубике (1к10). Если результат не больше EN, встреча будет. Например, при EN 4 результаты 1–4 означают встречу, а 5–10 нет: вероятность 40% за одну проверку. Мастер определяет, с кем или с чем столкнётся отряд и когда. Роли могут изменить отдельно число встреч в пути и на отдыхе; мастер также учитывает опасность места. EN не может быть меньше 1.</p>
+<h3 id="travel-speed">Скорость отряда: почему важен самый медленный</h3>
+<p>У каждого персонажа есть характеристика «Скорость» в листе персонажа (обычно это число клеток перемещения в бою). Для путешествия эти числа не складываются: смотрим на самого медленного участника. Для того, кто едет верхом или в повозке, берём скорость животного или транспорта. От этого зависит поправка к дневному темпу.</p>
+<div class="wide-table"><table class="look-table travel-compact"><caption>Минимальная скорость среди участников отряда</caption><thead><tr><th>Самая низкая скорость</th><th>Поправка к дальности за день</th></tr></thead><tbody><tr><th>3 и ниже</th><td>−1 гекс</td></tr><tr><th>4–6</th><td>Без поправки</td></tr><tr><th>7–9</th><td>+1 гекс</td></tr><tr><th>10 и выше</th><td>+2 гекса</td></tr></tbody></table></div>
+<p><strong>Дороги и вода:</strong> весь день по дороге даёт +1 гекс. Переправа через значительный водоём без моста или плавсредства либо движение против течения: −1 гекс. По течению: +1 гекс.</p>
+<h3 id="travel-example">Пример: один день обычным темпом</h3>
+<p>У троих героев Скорость 5, 6 и 7. За основу берём 5, поэтому обычный темп остаётся 2 гекса. Проводник выбирает безопасную задачу «Обычный путь» (+1 гекс), а отряд весь день идёт по дороге (+1). Итого <strong>4 гекса за день</strong>. Разведчик без броска ищет опасности, поэтому EN в пути снижается с 4 до 3 (30% за каждую проверку); EN на отдыхе остаётся 4. Мастер бросает 1к10 дважды: например, 8 и 3. Одна встреча состоится в течение дня, когда решит мастер.</p>
+<h3 id="travel-roles">Роли: кто чем занимается в дороге</h3>
+<p>Проводник ведёт отряд, разведчик ищет опасности, следопыт добывает пищу или ищет следы, помощник помогает другим. Проводник и разведчик обычно по одному; разведка мест разрешает второго разведчика с другой задачей. Помощников и следопытов может быть несколько. Роль необязательна: персонаж без роли может <a href="#travel-assist">помочь</a> союзнику с рискованной задачей.</p>
+<p id="travel-assist"><strong>Помощь.</strong> Опиши, чем помогаешь, и сделай свою проверку до проверки союзника. Твой исход I / II / III даёт ему −1 / +1 / +2 к броску соответственно.</p>
+<p>В таблице Л = Ловкость, Р = Разум, С = Сила. Для рискованной задачи брось 2к10 и прибавь указанную характеристику, а также применимые <a href="#check-modifiers">преимущества и помехи</a>. Выбери столбец соответствующей <a href="#checks">ступени проверки (исхода)</a>: <strong>I</strong> — неудача (до 11), <strong>II</strong> — частичный успех (12–16), <strong>III</strong> — полный успех (17+). При крите, роке и двойных преимуществах/помехах действуют отдельные правила по ссылке. Безопасной задаче бросок не нужен.</p>
+<div class="wide-table"><table class="look-table"><caption>Роли и <a href="#checks">исходы проверок</a></caption><thead><tr><th>Роль и задача</th><th>Безопасно / бросок</th><th><a href="#checks">I</a><br>Неудача</th><th><a href="#checks">II</a><br>Частичный успех</th><th><a href="#checks">III</a><br>Полный успех</th></tr></thead><tbody>
 <tr><th>Помощник · подбодрить</th><td>Без броска: один спутник получает +1 к следующему сопротивлению миазме.</td><td colspan="3">—</td></tr>
 <tr><th>Помощник · поддержать всех</th><td>Р или С; до 3 союзников в ролях.</td><td>−1 к проверкам их ролей сегодня.</td><td>+1 к этим проверкам.</td><td>+2 вместо +1.</td></tr>
 <tr><th>Проводник · обычный путь</th><td>Без броска: +1 гекс.</td><td colspan="3">—</td></tr>
